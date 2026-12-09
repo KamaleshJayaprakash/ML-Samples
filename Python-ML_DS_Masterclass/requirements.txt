@@ -1,0 +1,13 @@
+jupyter==1.1.1  # Installs the Jupyter tools used to work with notebooks.
+lxml==6.2.1  # Parses HTML and XML, including tables loaded into pandas.
+MarkupSafe==3.0.4  # Safely escapes text in rendered notebook templates.
+matplotlib==3.11.2  # Creates plots and visualizations.
+notebook==7.6.6  # Provides the browser-based Jupyter Notebook interface.
+numpy==2.5.5  # Provides arrays and numerical operations used throughout the coursework.
+openpyxl==3.1.5  # Reads and writes Excel .xlsx files.
+pandas==3.1.2  # Supports tabular data analysis and data cleaning.
+pillow==13.0.0  # Loads and processes image files.
+scikit-learn==1.9.1  # Provides machine-learning models and tools.
+scipy==1.18.1  # Provides scientific and statistical computing functions.
+seaborn==0.13.2  # Creates statistical data visualizations.
+SQLAlchemy==2.1.10  # Provides SQL database connectivity and toolkit features.
